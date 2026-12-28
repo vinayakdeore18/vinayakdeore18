@@ -1,16 +1,20 @@
 # 👋 Hi, I'm Vinayak Deore
 
-### .NET Backend & Fintech Software Engineer
+### 👨‍💻 Software Engineer | Backend & Systems Development
 
-I am a Software Engineer specializing in **C#, .NET and Backend Development**, with experience building secure and scalable financial technology solutions.
+I am a Software Engineer passionate about building scalable applications, designing efficient backend systems, and exploring the internal workings of software, operating systems and hardware.
 
-I enjoy understanding how things work internally — from application architecture and database systems to operating systems and low-level programming.
+My technical experience spans **C#, .NET, ASP.NET Core, Web API, Entity Framework Core, Dapper, SQL Server, MongoDB, Java, Spring Boot and Angular**. Alongside application development, I have a strong interest in **C/C++, Data Structures & Algorithms, Linux Internals and System Programming**, exploring low-level concepts such as memory management, process management, device drivers, multithreading, concurrency and operating system architecture.
 
-- 🔭 Working on backend engineering and fintech solutions.
-- 💻 Experienced in building RESTful APIs and enterprise backend applications.
-- 🏦 Interested in Banking Systems, Payment Integrations and Financial Technology.
-- 🧠 Exploring System Design, Cloud Computing, Docker and AI.
-- 🌱 Continuously learning and improving my engineering skills.
+- 💻 **Backend Development:** C#, .NET, ASP.NET Core, RESTful APIs, EF Core, Dapper.
+- 🎨 **Frontend Development:** Angular, TypeScript, JavaScript, HTML, CSS.
+- 🗄️ **Databases:** Microsoft SQL Server, MySQL, MongoDB, Redis.
+- ⚙️ **Programming Languages:** C, C++, C#, Java and JavaScript.
+- 🖥️ **System Programming:** Linux Internals, Device Drivers, File Systems, Memory Management, Process Management and System Calls.
+- 🧵 **Concurrency & Multithreading:** Threads, Synchronization, Mutexes, Semaphores, Locks, Race Conditions, Deadlocks and Parallel Programming.
+- ☁️ **Cloud & DevOps:** Microsoft Azure, Docker, Git and CI/CD.
+- 🤖 **AI & Emerging Technologies:** Artificial Intelligence, Machine Learning Fundamentals, Generative AI, LLMs, RAG and AI-powered application development.
+- 🧩 **Engineering Interests:** System Design, Software Architecture, Distributed Systems, Performance Optimization, Data Structures and Algorithms.
 
 ---
 
@@ -33,57 +37,22 @@ I enjoy understanding how things work internally — from application architectu
 
 ---
 
-## 🏦 Areas of Interest
+## 🧠 Areas of Interest
 
-- Banking & Financial Technology
-- REST API Development
-- Payment Systems & UPI
-- Card Tokenization & Payment Security
-- Database Design & Optimization
-- Object-Oriented Programming & Design Patterns
-- System Design & Distributed Systems
-- Operating Systems & System Programming
-- Cloud Computing & DevOps
-
----
-
-## 📌 Featured Projects
-
-### 💾 Customized Virtual File System
-
-C++ | File Systems | System Programming
-
-Exploring file-system concepts and implementing a customized virtual file system.
-
-[View Project](https://github.com/vinayakdeore18/CVFS-Customized-Virtual-File-System-)
-
-### 📚 Generic Data Structure Library
-
-C++ | Data Structures | Generic Programming
-
-Implementation of reusable generic data structures.
-
-[View Project](https://github.com/vinayakdeore18/Generic-Data-structure-Library-Project)
-
-### 🔐 File Packer Unpacker with Encryption
-
-Java | File Handling | Encryption
-
-A project focused on file packing, unpacking and encryption concepts.
-
-[View Project](https://github.com/vinayakdeore18/File-Packer-Unpacker-with-Encryption-Project)
+- **Backend Engineering** – Building scalable, maintainable and high-performance backend applications.
+- **System Design & Architecture** – Designing modular, distributed and fault-tolerant systems.
+- **Data Structures & Algorithms** – Problem-solving, algorithmic thinking and optimization.
+- **Operating Systems & Internals** – Understanding process management, memory management, threads and Linux internals.
+- **System Programming** – Low-level programming, file systems, memory handling and OS interactions.
+- **Database Engineering** – Database design, query optimization, indexing, transactions and performance tuning.
+- **Object-Oriented Design** – SOLID principles, design patterns and clean architecture.
+- **Cloud Computing & DevOps** – Docker, containerization, Azure and CI/CD automation.
+- **Distributed Systems & Networking** – Communication protocols, concurrency and inter-service communication.
+- **Artificial Intelligence & Machine Learning** – Exploring AI fundamentals, machine learning concepts and practical AI applications.
+- **Generative AI & LLMs** – Exploring Large Language Models, prompt engineering, RAG and AI-powered application development.
+- **AI Integration & Automation** – Building intelligent applications by integrating AI models, APIs and automation workflows.
 
 ---
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vinayakdeore18&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vinayakdeore18&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=vinayakdeore18&theme=tokyonight&hide_border=true)
----
-
 
 ## 🤝 Connect With Me
 
