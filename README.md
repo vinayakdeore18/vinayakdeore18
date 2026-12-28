@@ -17,26 +17,19 @@ I enjoy understanding how things work internally — from application architectu
 ## 🚀 Technical Skills
 
 ### Backend Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=cs,dotnet,java,spring](https://skillicons.dev/icons?i=cs,dotnet,java,spring)" /> \</p>
+![Backend](https://skillicons.dev/icons?i=cs,dotnet,java,spring)
 
 ### Database & Storage
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mssql,mysql,mongodb,redis](https://skillicons.dev/icons?i=mssql,mysql,mongodb,redis)" /> \</p>
+![Database](https://skillicons.dev/icons?i=mysql,mongodb,redis)
 
 ### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,angular](https://skillicons.dev/icons?i=html,css,js,angular)" />
-\</p>
+![Frontend](https://skillicons.dev/icons?i=html,css,js,angular)
 
 ### Cloud, DevOps & Tools
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=azure,docker,git,github,linux,vscode,visualstudio](https://skillicons.dev/icons?i=azure,docker,git,github,linux,vscode,visualstudio)" /> \</p>
+![Tools](https://skillicons.dev/icons?i=azure,docker,git,github,linux,vscode)
 
 ### Programming & Systems
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,linux](https://skillicons.dev/icons?i=c,cpp,java,linux)" /> \</p>
+![Programming](https://skillicons.dev/icons?i=c,cpp,java,linux)
 
 ---
 
@@ -84,16 +77,19 @@ A project focused on file packing, unpacking and encryption concepts.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=vinayakdeore18&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=vinayakdeore18\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vinayakdeore18&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vinayakdeore18\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vinayakdeore18&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=vinayakdeore18&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=vinayakdeore18\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vinayakdeore18&layout=compact&theme=tokyonight&hide_border=true)
 
+![GitHub Streak](https://streak-stats.demolab.com?user=vinayakdeore18&theme=tokyonight&hide_border=true)
 ---
+
 
 ## 🤝 Connect With Me
 
-\<p>   \<a href="[https://github.com/vinayakdeore18](https://github.com/vinayakdeore18)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/vinayak-deore/](https://www.linkedin.com/in/vinayak-deore/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinayakdeore18)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinayak-deore/)
 ---
 
 ⭐ *Always learning, building and improving.*
